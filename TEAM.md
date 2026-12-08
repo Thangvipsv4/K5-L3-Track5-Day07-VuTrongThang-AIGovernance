@@ -25,9 +25,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 ## INDIVIDUAL
 
-Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
-
 ### @Thangvipsv4
 
-- Việc đã làm:
-- Điều học được:
+- **Việc đã làm:** Phân tích dữ liệu huấn luyện DriverFast, xây dựng Datasheet, danh mục hệ thống AI, sổ đăng ký rủi ro và hoàn thiện Charter quản trị AI với sự hỗ trợ của ChatGPT và Codex.
+- **Điều học được:** Loại bỏ thuộc tính giới tính không đồng nghĩa với loại bỏ thiên lệch của AI. Ngoài ra, hệ thống có mức rủi ro thấp theo luật vẫn có thể gây tác động nội bộ cao và cần được kiểm soát chặt chẽ.
