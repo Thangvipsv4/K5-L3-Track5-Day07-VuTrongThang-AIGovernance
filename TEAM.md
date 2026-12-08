@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 07
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** VuTrongThang ( cá nhân )
+- **Lớp** L3-track 5
 - **Nhóm đọc chéo datasheet của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Thangvipsv4 | | | Phụ trách Lab 7 và capstone cá nhân |
 
 ## Vai trong ba chu trình và Lab 7
 
@@ -19,16 +18,16 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · vòng đời AI | | | |
-| Chu trình 2 · rủi ro AI | | | |
-| Chu trình 3 · yêu cầu kiểm được | | | |
-| Lab 7 | | | |
+| Chu trình 1 · vòng đời AI | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Chu trình 2 · rủi ro AI | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Chu trình 3 · yêu cầu kiểm được | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Lab 7 | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @Thangvipsv4
 
 - Việc đã làm:
 - Điều học được:

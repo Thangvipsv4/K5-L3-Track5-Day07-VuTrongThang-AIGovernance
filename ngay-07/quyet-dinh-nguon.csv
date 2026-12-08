@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Hồ sơ được thu để xét tuyển; điều khoản cải thiện dịch vụ không cung cấp bằng chứng đồng ý riêng cho mục đích huấn luyện.",,"Chỉ xem xét lại khi có căn cứ hợp pháp phù hợp với mục đích huấn luyện."
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng không bật sẵn và nêu rõ mục đích huấn luyện; tuy nhiên báo cáo ghi nhận 23 hồ sơ đã phản đối.",phan_doi_huan_luyen=co,"Loại hồ sơ đã phản đối; kiểm chứng điều kiện ẩn tên và tiếp tục đánh giá thiên lệch của nhãn."
+S2_MOI_GIOI,LOAI,"Hóa đơn mua dữ liệu không chứng minh quyền sử dụng để huấn luyện; mục đích thu thập chưa rõ và tương quan điểm test với nhãn là -0,11.",,"Cần xác minh nguồn gốc hợp pháp và tiêu chí gán nhãn của bên môi giới."
+S3_DOI_TAC,LOAI,"Hợp đồng chuyển giao phục vụ vận hành đội xe không cung cấp căn cứ cho mục đích huấn luyện tuyển dụng; tiêu chí gán nhãn khác CaseCo.",,"Cần xác minh căn cứ sử dụng cho mục đích mới và tính tương thích của nhãn."
